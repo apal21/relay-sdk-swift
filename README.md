@@ -269,7 +269,7 @@ From the canonical `relay-sdk` source checkout, compile the iOS package and its 
 ```sh
 cd "/path/to/relay-sdk/sdk/ios"
 relayBuildDir="$(mktemp -d)"
-xcodebuild -scheme RelaySDK -destination 'generic/platform=iOS Simulator' \
+xcodebuild -scheme RelaySDK-Package -destination 'generic/platform=iOS Simulator' \
   -derivedDataPath "$relayBuildDir" -jobs 2 CODE_SIGNING_ALLOWED=NO build-for-testing
 ```
 
